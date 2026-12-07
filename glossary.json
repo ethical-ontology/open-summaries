@@ -1,0 +1,197 @@
+{
+  "name": "Ethical Ontology glossary",
+  "author": "Alessio Montaruli",
+  "orcid": "0009-0008-5435-3692",
+  "licence": "CC-BY-4.0",
+  "terms": [
+    {
+      "term": "A-metaphysical",
+      "definition": "Describing what is without placing beneath it anything that holds its title; neither built on metaphysics nor on its negation",
+      "where_argued": "*Positive No-Ground*; *The Calculus of Modal Coincidence*; *Gigantomachia*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Positive no-ground",
+      "definition": "The common stated positively, without a ground or first principle beneath it",
+      "where_argued": "*Positive No-Ground*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "The common",
+      "definition": "What is shared (a language, practice, manner) and owned by no one; \"what is common does not command\"",
+      "where_argued": "*Positive No-Ground*; *Volume I*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Manner",
+      "definition": "A repeatable, ownerless determination: how something is done or lived, in so far as it can be the same in many cases",
+      "where_argued": "*Gigantomachia*, Book I",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Occurrence",
+      "definition": "This singular doing or life",
+      "where_argued": "*Gigantomachia*, Book I",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Way (of being)",
+      "definition": "How the whole of something is there; there is more than one, and how many is not known",
+      "where_argued": "*Gigantomachia*; *Ontological Pluralism*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Modal coincidence",
+      "definition": "Manner and occurrence as one obtaining \"under two determinations that were never separate\"",
+      "where_argued": "*Volume I*; *The Calculus of Modal Coincidence*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "The who",
+      "definition": "The modal category of \"the whole obtaining as someone rather than merely as something\"",
+      "where_argued": "*Volume I*; *The Who as a Modal Category*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Ownness",
+      "definition": "The differentia of the who; not possession, privacy or a hidden property",
+      "where_argued": "*Volume I*; *The Individuating Factor*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Non-vicariousness",
+      "definition": "The character by which ownness marks off its category: another can take over everything transferable and cannot be this one",
+      "where_argued": "*The Who as a Modal Category*, §6",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Non-scalar",
+      "definition": "Admitting no degrees: \"No one can be more or less a who.\"",
+      "where_argued": "*Across the Categorial Difference*; *Ontological Pluralism*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Substitution trial",
+      "definition": "A controlled test in which a substitute succeeds at everything transferable and the one replaced is not restored",
+      "where_argued": "*Volume I*; *Ontological Pluralism*; *The Three Differences*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Three differences",
+      "definition": "Ontological (what / HOW), categorial (one HOW / another HOW), lateral (this own / another own)",
+      "where_argued": "*The Three Differences and the Sense of Being*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Locus",
+      "definition": "\"the point at which the answer can no longer be passed onwards without changing whose answer it is\"; not a someone",
+      "where_argued": "*The Locus*; *Positive No-Ground*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Answerability",
+      "definition": "Standing as the locus (person or institution) to whom an account for a deed can be put; located, never dissolved into a system",
+      "where_argued": "*The Locus*; *Positive No-Ground*; *Gigantomachia*, Book IV",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Ontological responsibility",
+      "definition": "That someone takes part as this one and no other can take part in their place; \"no guilt, no merit and no duty\"",
+      "where_argued": "*Gigantomachia*, Book I, ch. 5",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Had / held open",
+      "definition": "A capacity is had by someone there before it; the manner of a life is held open in and as that life, \"with no holder prior to the holding\"",
+      "where_argued": "*Gigantomachia*, Book III, ch. 4",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Seat",
+      "definition": "A first term that authorises the field, ends the question of right, and is exempt from its own question",
+      "where_argued": "*Gigantomachia*; *Volume II*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Three kinds of empty seat",
+      "definition": "A guarded vacancy (kept empty by those who answer to one another), an automated vacancy (warrant everywhere and no one warrants), and a vacancy that itself does the work (ceremony, acclamation and administration sustained around an empty throne); all distinct from \"no seat is needed\"",
+      "where_argued": "*Gigantomachia*, Book IV, ch. 16; Book V, ch. 5",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Being by Proxy",
+      "definition": "When a primary case holds another's \"title to count as a being on the derivative's behalf\"",
+      "where_argued": "*Being by Proxy*; *Across the Categorial Difference*, §3",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Title-holding",
+      "definition": "The relation in which one term holds the warrant on which another counts; distinct from causing, grounding and defining",
+      "where_argued": "*Being by Proxy*; *Begleiten können*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Focality / univocity",
+      "definition": "The two traditional answers to how many ways of being form one field: ordering to a primary case, or one common concept",
+      "where_argued": "*Across the Categorial Difference*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Structural veil",
+      "definition": "The form in which generated output returns as fluent answer while concealing the places its words came from",
+      "where_argued": "*Reading Between the Times*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Locus-reinjection",
+      "definition": "Returning generated language to the sites from which answerability can arise",
+      "where_argued": "*Reading Between the Times*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "*Intus legere*",
+      "definition": "\"Reading within\": intelligence as situated reading",
+      "where_argued": "*Reading Between the Times*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Constitution without absolution",
+      "definition": "The shared world makes persons possible; persons alone answer",
+      "where_argued": "*Koinonia*; *The Who as a Modal Category*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "term": "Defeat conditions",
+      "definition": "The printed findings that would show a claim wrong",
+      "where_argued": "every main work; *The Record* for *Gigantomachia*",
+      "author": "Alessio Montaruli",
+      "licence": "CC-BY-4.0"
+    }
+  ]
+}

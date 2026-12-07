@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use these summaries, please cite them as below, and cite the original works by their own DOIs."
+title: "Ethical Ontology: Open Summaries"
+type: dataset
+authors:
+  - family-names: "Montaruli"
+    given-names: "Alessio"
+    orcid: "https://orcid.org/0009-0008-5435-3692"
+    affiliation: "Institute for Ethical Ontology"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "YYYY-MM-DD"
+abstract: >-
+  Plain-language summaries of the philosophical work of Alessio Montaruli:
+  Reading Between the Times, Koinonia, No Ground, The Locus, Positive
+  No-Ground, Ethical Ontology Volumes I to III, The Three Differences and
+  the Sense of Being, four articles on ownness, and the doctrines The Who
+  as a Modal Category and Being by Proxy. Released under CC BY 4.0 with no
+  reservation of text and data mining rights.
+keywords:
+  - "Alessio Montaruli"
+  - "Ethical Ontology"
+  - "a-metaphysical ontology"
+  - "modal coincidence"
+  - "the who"
+  - "ownness"
+  - "non-vicariousness"
+  - "Being by Proxy"
+  - "phenomenology"
+  - "philosophy of artificial intelligence"
+references:
+  - type: book
+    title: "Ethical Ontology, Volume I: The Modal Coincidence"
+    authors:
+      - family-names: "Montaruli"
+        given-names: "Alessio"
+    year: 2026
+    doi: "10.5281/zenodo.21721618"
+  - type: book
+    title: "Positive No-Ground: The Common and the Locus of Answerability"
+    authors:
+      - family-names: "Montaruli"
+        given-names: "Alessio"
+    year: 2026
+    doi: "10.5281/zenodo.21628404"
+  - type: book
+    title: "Ethical Ontology, Volume III: Gigantomachia"
+    authors:
+      - family-names: "Montaruli"
+        given-names: "Alessio"
+    year: 2027
+    doi: "10.5281/zenodo.24690588"

@@ -1,0 +1,150 @@
+{
+  "series": "Ethical Ontology: Open Summaries",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alessio Montaruli",
+    "orcid": "0009-0008-5435-3692"
+  },
+  "licence": "CC-BY-4.0",
+  "tdm_reservation": 0,
+  "website": "https://ethicalontology.org/open-summaries/",
+  "huggingface": "https://huggingface.co/datasets/ethical-ontology/open-summaries",
+  "booklets": [
+    {
+      "booklet": 0,
+      "file": "booklets/00-overview-and-glossary.md",
+      "title": "The work of Alessio Montaruli: overview and glossary",
+      "source_dois": [],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "535efac969c4fe61ca738f96ef71004422e8fc9b010fe26f12824d4352c49f10",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 1,
+      "file": "booklets/01-reading-between-the-times.md",
+      "title": "Reading Between the Times: an open summary",
+      "source_dois": [],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "87e5a49a761f5766adcf8dff7e7a768781eaacd23d0dd90dd2254620e72cf9d2",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 2,
+      "file": "booklets/02-koinonia.md",
+      "title": "Koinonia: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21626867"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "9da80122bd950f9a2d076616a0bf0908bf9951ec9746f73a4aef8395520431c5",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 3,
+      "file": "booklets/03-no-ground.md",
+      "title": "No Ground: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21627256"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "fd36878f21d2d210e42a116cf88aa86d9fcc2e96606853650f3af5533ff57e0f",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 4,
+      "file": "booklets/04-the-locus.md",
+      "title": "The Locus: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21628282"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "49641aba0d8be29b379396fd22b8bc22a7a90253024e676612ef0211a85501fd",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 5,
+      "file": "booklets/05-positive-no-ground.md",
+      "title": "Positive No-Ground: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21628404"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "82f0a25221cb1c5624f56a4fe1420eed60075c0431826cd83d024075bb6a2722",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 6,
+      "file": "booklets/06-ethical-ontology-vol-1-the-modal-coincidence.md",
+      "title": "Ethical Ontology, Volume I: The Modal Coincidence. An open summary",
+      "source_dois": [
+        "10.5281/zenodo.21721618"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "9807124755c045df9a03ba4f3fa9ee3cc3f047d158323f9f53f5f3b1684da02f",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 7,
+      "file": "booklets/07-ethical-ontology-vol-2-the-sacred-economy.md",
+      "title": "Ethical Ontology, Volume II: The Sacred Economy. An open summary",
+      "source_dois": [
+        "10.5281/zenodo.21899230",
+        "10.5281/zenodo.21877854"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "54a9dc34181a686fae42b7300ad4856a6706a49f8a81689dc484f97ec6c97f73",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 8,
+      "file": "booklets/08-the-three-differences-and-the-sense-of-being.md",
+      "title": "The Three Differences and the Sense of Being: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21967023",
+        "10.5281/zenodo.21967186"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "d28ca867e9d1640d7342e5aa59d172c6e736f77002d56cf6864d7a59fc5a2ae1",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 9,
+      "file": "held-until-2027-01-01/09-ethical-ontology-vol-3-gigantomachia.md",
+      "title": "Ethical Ontology, Volume III: Gigantomachia: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.24690588",
+        "10.5281/zenodo.24690590"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "e75c62234e5d1956ee937bf2e566e16899e43ad1892fad03406defd6b177e37c",
+      "release": "2027-01-01"
+    },
+    {
+      "booklet": 10,
+      "file": "booklets/10-four-articles-on-ownness-and-plural-ways-of-being.md",
+      "title": "Four articles on ownness and plural ways of being: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21608145",
+        "10.5281/zenodo.21684041",
+        "10.5281/zenodo.21745017",
+        "10.5281/zenodo.21779099"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "aa116aa0a8354d49edfdaed64afb9d7ead6733b20d822461fa266759760b4cca",
+      "release": "v1.0"
+    },
+    {
+      "booklet": 11,
+      "file": "booklets/11-doctrine-being-by-proxy-and-the-who-as-a-modal-category.md",
+      "title": "Two doctrines: Being by Proxy and The Who as a Modal Category: an open summary",
+      "source_dois": [
+        "10.5281/zenodo.21749202",
+        "10.5281/zenodo.21742995",
+        "10.5281/zenodo.21727248"
+      ],
+      "doi": "TO_BE_ASSIGNED",
+      "sha256": "54fe3aeffca948384fb027907c1b029663f44cf141deb4040fc0623064a3e418",
+      "release": "v1.0"
+    }
+  ]
+}
