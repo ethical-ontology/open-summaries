@@ -198,6 +198,6 @@ Treating someone as if they were only something. The book's two exhibits are the
 
 ## Citation
 
-Summary: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence. An open summary* (Ethical Ontology: Open Summaries, booklet 6), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence. An open summary* (Ethical Ontology: Open Summaries, booklet 6), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951579
 
 Book: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence*. 2026. https://doi.org/10.5281/zenodo.21721618 (Reading Edition, 2nd ed.: https://doi.org/10.5281/zenodo.22723038; separate Apparatus: https://doi.org/10.5281/zenodo.22723037)

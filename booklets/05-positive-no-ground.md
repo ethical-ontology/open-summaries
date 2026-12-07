@@ -170,6 +170,6 @@ Performances can be delegated; deeds remain attributable. Delegation that is use
 
 ## Citation
 
-Summary: Alessio Montaruli, *Positive No-Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 5), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Positive No-Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 5), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951577
 
 Book: Alessio Montaruli, *Positive No-Ground: The Common and the Locus of Answerability*. 2026. https://doi.org/10.5281/zenodo.21628404

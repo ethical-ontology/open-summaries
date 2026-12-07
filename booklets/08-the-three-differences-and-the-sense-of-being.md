@@ -130,6 +130,6 @@ It accepts that Heidegger distinguished human temporality from the temporality o
 
 ## Citation
 
-Summary: Alessio Montaruli, *The Three Differences and the Sense of Being: an open summary* (Ethical Ontology: Open Summaries, booklet 8), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *The Three Differences and the Sense of Being: an open summary* (Ethical Ontology: Open Summaries, booklet 8), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951583
 
 Article: Alessio Montaruli, "The Three Differences and the Sense of Being: What / HOW, HOW / HOW, and this own / another own", v1.0.1, 2026. https://doi.org/10.5281/zenodo.21967023

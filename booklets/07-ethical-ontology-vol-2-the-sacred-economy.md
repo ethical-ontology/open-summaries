@@ -109,6 +109,6 @@ Whether a seat kept empty by those who answer differs from a centre empty becaus
 
 ## Citation
 
-Summary: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy. An open summary* (Ethical Ontology: Open Summaries, booklet 7), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy. An open summary* (Ethical Ontology: Open Summaries, booklet 7), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951581
 
 Book: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy*, Reading Edition. Institute for Ethical Ontology, 2026. https://doi.org/10.5281/zenodo.21899230. Trial Record: https://doi.org/10.5281/zenodo.21877854

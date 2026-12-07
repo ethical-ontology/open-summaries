@@ -179,6 +179,6 @@ The boy chooses the words himself after the winter. The book reports that they w
 
 ## Citation
 
-Summary: Alessio Montaruli, *The Locus: an open summary* (Ethical Ontology: Open Summaries, booklet 4), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *The Locus: an open summary* (Ethical Ontology: Open Summaries, booklet 4), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951575
 
 Book: Alessio Montaruli, *The Locus: The Address, the Deed, and the One Who Answers*. 2026. https://doi.org/10.5281/zenodo.21628282

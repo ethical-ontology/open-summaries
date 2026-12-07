@@ -180,6 +180,6 @@ The free act by which the one wronged closes an unpayable account: not denying, 
 
 ## Citation
 
-Summary: Alessio Montaruli, *No Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 3), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *No Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 3), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951573
 
 Book: Alessio Montaruli, *No Ground*. 2026. https://doi.org/10.5281/zenodo.21627256

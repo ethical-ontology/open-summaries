@@ -191,6 +191,6 @@ No. Its stated discipline is to "credit generously, claim narrowly" and to say "
 
 ## Citation
 
-Summary: Alessio Montaruli, *Koinonia: an open summary* (Ethical Ontology: Open Summaries, booklet 2), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Koinonia: an open summary* (Ethical Ontology: Open Summaries, booklet 2), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951571
 
 Book: Alessio Montaruli, *Koinonia: A Phenomenology of Being-With*. 2026. https://doi.org/10.5281/zenodo.21626867

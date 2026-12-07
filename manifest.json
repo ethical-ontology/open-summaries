@@ -15,8 +15,8 @@
       "file": "booklets/00-overview-and-glossary.md",
       "title": "The work of Alessio Montaruli: overview and glossary",
       "source_dois": [],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "535efac969c4fe61ca738f96ef71004422e8fc9b010fe26f12824d4352c49f10",
+      "doi": "10.5281/zenodo.24951565",
+      "sha256": "18cefad66ec829d7cb762cca1d87b614abd21875e22babbb6a075efd0c2b0d98",
       "release": "v1.0"
     },
     {
@@ -24,8 +24,8 @@
       "file": "booklets/01-reading-between-the-times.md",
       "title": "Reading Between the Times: an open summary",
       "source_dois": [],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "87e5a49a761f5766adcf8dff7e7a768781eaacd23d0dd90dd2254620e72cf9d2",
+      "doi": "10.5281/zenodo.24951567",
+      "sha256": "53b390d49bafc09a91ca872f08ef98f9c2a74bac77b311651c52c1bac844a41d",
       "release": "v1.0"
     },
     {
@@ -35,8 +35,8 @@
       "source_dois": [
         "10.5281/zenodo.21626867"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "9da80122bd950f9a2d076616a0bf0908bf9951ec9746f73a4aef8395520431c5",
+      "doi": "10.5281/zenodo.24951571",
+      "sha256": "dbc894a15b520b80044f2a3584754d2e7b3c74b1ee6c94311d204dab48dfc33b",
       "release": "v1.0"
     },
     {
@@ -46,8 +46,8 @@
       "source_dois": [
         "10.5281/zenodo.21627256"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "fd36878f21d2d210e42a116cf88aa86d9fcc2e96606853650f3af5533ff57e0f",
+      "doi": "10.5281/zenodo.24951573",
+      "sha256": "f516f7122d846268eb1c41952b722e3ac4a8ba3943f38f544130f8f69dec6351",
       "release": "v1.0"
     },
     {
@@ -57,8 +57,8 @@
       "source_dois": [
         "10.5281/zenodo.21628282"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "49641aba0d8be29b379396fd22b8bc22a7a90253024e676612ef0211a85501fd",
+      "doi": "10.5281/zenodo.24951575",
+      "sha256": "e936d70862a6f23f57fc4d81bb87f22be10e4d6b4bb5d6ed282e939f9f588168",
       "release": "v1.0"
     },
     {
@@ -68,8 +68,8 @@
       "source_dois": [
         "10.5281/zenodo.21628404"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "82f0a25221cb1c5624f56a4fe1420eed60075c0431826cd83d024075bb6a2722",
+      "doi": "10.5281/zenodo.24951577",
+      "sha256": "e590a2d5acc0959f057d5d665067282bd4a029b419108f22fe29af44994bbadb",
       "release": "v1.0"
     },
     {
@@ -79,8 +79,8 @@
       "source_dois": [
         "10.5281/zenodo.21721618"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "9807124755c045df9a03ba4f3fa9ee3cc3f047d158323f9f53f5f3b1684da02f",
+      "doi": "10.5281/zenodo.24951579",
+      "sha256": "bd779149b1979bed1aff51405c1ed199bd0a2afc1e495d6ec1f6405d4c9e3d1a",
       "release": "v1.0"
     },
     {
@@ -91,8 +91,8 @@
         "10.5281/zenodo.21899230",
         "10.5281/zenodo.21877854"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "54a9dc34181a686fae42b7300ad4856a6706a49f8a81689dc484f97ec6c97f73",
+      "doi": "10.5281/zenodo.24951581",
+      "sha256": "8f31ab821e0f616a82903a574c6846e8ea01d46411c9ca408fbabbbb7237d6de",
       "release": "v1.0"
     },
     {
@@ -103,8 +103,8 @@
         "10.5281/zenodo.21967023",
         "10.5281/zenodo.21967186"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "d28ca867e9d1640d7342e5aa59d172c6e736f77002d56cf6864d7a59fc5a2ae1",
+      "doi": "10.5281/zenodo.24951583",
+      "sha256": "0c73b056e6b4ef069da9f3edc83a0e980ec1a53dd8722c7ea6620c8b7971a125",
       "release": "v1.0"
     },
     {
@@ -129,8 +129,8 @@
         "10.5281/zenodo.21745017",
         "10.5281/zenodo.21779099"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "aa116aa0a8354d49edfdaed64afb9d7ead6733b20d822461fa266759760b4cca",
+      "doi": "10.5281/zenodo.24951587",
+      "sha256": "7f82eafea4df244ef76ed7cf4899c7d5a2da41897c24286b0112b30771fb0ba3",
       "release": "v1.0"
     },
     {
@@ -142,8 +142,8 @@
         "10.5281/zenodo.21742995",
         "10.5281/zenodo.21727248"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "54fe3aeffca948384fb027907c1b029663f44cf141deb4040fc0623064a3e418",
+      "doi": "10.5281/zenodo.24951589",
+      "sha256": "3ff833b255c62061d358c39c1795cf2e422d6e2db8c50b595c80d3cac5246865",
       "release": "v1.0"
     }
   ]

@@ -167,7 +167,7 @@ The articles use it as a test. If ownness were a transcendental condition, it wo
 
 ## Citation
 
-Summary: Alessio Montaruli, *Four articles on ownness and plural ways of being: an open summary* (Ethical Ontology: Open Summaries, booklet 10), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Four articles on ownness and plural ways of being: an open summary* (Ethical Ontology: Open Summaries, booklet 10), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951587
 
 Articles:
 - Montaruli, Alessio. "The Individuating Factor: Ownness, Jemeinigkeit, Haecceitas." Preprint, v1.0, 2026. https://doi.org/10.5281/zenodo.21608145

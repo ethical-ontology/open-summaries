@@ -196,6 +196,6 @@ It is the early AI work that precedes the series. Its notions of locus, shared l
 
 ## Citation
 
-Summary: Alessio Montaruli, *Reading Between the Times: an open summary* (Ethical Ontology: Open Summaries, booklet 1), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Reading Between the Times: an open summary* (Ethical Ontology: Open Summaries, booklet 1), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951567
 
 Book: Alessio Montaruli, *Reading Between the Times: Intus Legere, Vectorization, and the Structural Veil of AI Output*. KiTalent Research, 2026. https://kitalent.com/research/reading-between-the-times

@@ -151,7 +151,7 @@ No. The machine case "returned no verdict" and is recorded as open in both direc
 
 ## Citation
 
-Summary: Alessio Montaruli, *Two doctrines: Being by Proxy and The Who as a Modal Category: an open summary* (Ethical Ontology: Open Summaries, booklet 11), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Two doctrines: Being by Proxy and The Who as a Modal Category: an open summary* (Ethical Ontology: Open Summaries, booklet 11), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951589
 
 Doctrine statements:
 - Montaruli, Alessio. "The Who as a Modal Category." Institute for Ethical Ontology, 2026. https://doi.org/10.5281/zenodo.21742995

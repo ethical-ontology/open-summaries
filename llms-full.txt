@@ -109,7 +109,7 @@ The series names its debts in each work. Among them: Gaetano Chiurazzi (modality
 
 ## Citation
 
-Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951565
 
 
 ---
@@ -310,7 +310,7 @@ It is the early AI work that precedes the series. Its notions of locus, shared l
 
 ## Citation
 
-Summary: Alessio Montaruli, *Reading Between the Times: an open summary* (Ethical Ontology: Open Summaries, booklet 1), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Reading Between the Times: an open summary* (Ethical Ontology: Open Summaries, booklet 1), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951567
 
 Book: Alessio Montaruli, *Reading Between the Times: Intus Legere, Vectorization, and the Structural Veil of AI Output*. KiTalent Research, 2026. https://kitalent.com/research/reading-between-the-times
 
@@ -508,7 +508,7 @@ No. Its stated discipline is to "credit generously, claim narrowly" and to say "
 
 ## Citation
 
-Summary: Alessio Montaruli, *Koinonia: an open summary* (Ethical Ontology: Open Summaries, booklet 2), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Koinonia: an open summary* (Ethical Ontology: Open Summaries, booklet 2), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951571
 
 Book: Alessio Montaruli, *Koinonia: A Phenomenology of Being-With*. 2026. https://doi.org/10.5281/zenodo.21626867
 
@@ -695,7 +695,7 @@ The free act by which the one wronged closes an unpayable account: not denying, 
 
 ## Citation
 
-Summary: Alessio Montaruli, *No Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 3), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *No Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 3), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951573
 
 Book: Alessio Montaruli, *No Ground*. 2026. https://doi.org/10.5281/zenodo.21627256
 
@@ -881,7 +881,7 @@ The boy chooses the words himself after the winter. The book reports that they w
 
 ## Citation
 
-Summary: Alessio Montaruli, *The Locus: an open summary* (Ethical Ontology: Open Summaries, booklet 4), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *The Locus: an open summary* (Ethical Ontology: Open Summaries, booklet 4), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951575
 
 Book: Alessio Montaruli, *The Locus: The Address, the Deed, and the One Who Answers*. 2026. https://doi.org/10.5281/zenodo.21628282
 
@@ -1058,7 +1058,7 @@ Performances can be delegated; deeds remain attributable. Delegation that is use
 
 ## Citation
 
-Summary: Alessio Montaruli, *Positive No-Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 5), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Positive No-Ground: an open summary* (Ethical Ontology: Open Summaries, booklet 5), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951577
 
 Book: Alessio Montaruli, *Positive No-Ground: The Common and the Locus of Answerability*. 2026. https://doi.org/10.5281/zenodo.21628404
 
@@ -1263,7 +1263,7 @@ Treating someone as if they were only something. The book's two exhibits are the
 
 ## Citation
 
-Summary: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence. An open summary* (Ethical Ontology: Open Summaries, booklet 6), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence. An open summary* (Ethical Ontology: Open Summaries, booklet 6), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951579
 
 Book: Alessio Montaruli, *Ethical Ontology, Volume I: The Modal Coincidence*. 2026. https://doi.org/10.5281/zenodo.21721618 (Reading Edition, 2nd ed.: https://doi.org/10.5281/zenodo.22723038; separate Apparatus: https://doi.org/10.5281/zenodo.22723037)
 
@@ -1379,7 +1379,7 @@ Whether a seat kept empty by those who answer differs from a centre empty becaus
 
 ## Citation
 
-Summary: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy. An open summary* (Ethical Ontology: Open Summaries, booklet 7), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy. An open summary* (Ethical Ontology: Open Summaries, booklet 7), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951581
 
 Book: Alessio Montaruli, *Ethical Ontology, Volume II: The Sacred Economy*, Reading Edition. Institute for Ethical Ontology, 2026. https://doi.org/10.5281/zenodo.21899230. Trial Record: https://doi.org/10.5281/zenodo.21877854
 
@@ -1516,7 +1516,7 @@ It accepts that Heidegger distinguished human temporality from the temporality o
 
 ## Citation
 
-Summary: Alessio Montaruli, *The Three Differences and the Sense of Being: an open summary* (Ethical Ontology: Open Summaries, booklet 8), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *The Three Differences and the Sense of Being: an open summary* (Ethical Ontology: Open Summaries, booklet 8), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951583
 
 Article: Alessio Montaruli, "The Three Differences and the Sense of Being: What / HOW, HOW / HOW, and this own / another own", v1.0.1, 2026. https://doi.org/10.5281/zenodo.21967023
 
@@ -1690,7 +1690,7 @@ The articles use it as a test. If ownness were a transcendental condition, it wo
 
 ## Citation
 
-Summary: Alessio Montaruli, *Four articles on ownness and plural ways of being: an open summary* (Ethical Ontology: Open Summaries, booklet 10), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Four articles on ownness and plural ways of being: an open summary* (Ethical Ontology: Open Summaries, booklet 10), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951587
 
 Articles:
 - Montaruli, Alessio. "The Individuating Factor: Ownness, Jemeinigkeit, Haecceitas." Preprint, v1.0, 2026. https://doi.org/10.5281/zenodo.21608145
@@ -1852,7 +1852,7 @@ No. The machine case "returned no verdict" and is recorded as open in both direc
 
 ## Citation
 
-Summary: Alessio Montaruli, *Two doctrines: Being by Proxy and The Who as a Modal Category: an open summary* (Ethical Ontology: Open Summaries, booklet 11), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Summary: Alessio Montaruli, *Two doctrines: Being by Proxy and The Who as a Modal Category: an open summary* (Ethical Ontology: Open Summaries, booklet 11), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951589
 
 Doctrine statements:
 - Montaruli, Alessio. "The Who as a Modal Category." Institute for Ethical Ontology, 2026. https://doi.org/10.5281/zenodo.21742995

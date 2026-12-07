@@ -103,4 +103,4 @@ The series names its debts in each work. Among them: Gaetano Chiurazzi (modality
 
 ## Citation
 
-Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. [DOI to be assigned on deposit]
+Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951565
