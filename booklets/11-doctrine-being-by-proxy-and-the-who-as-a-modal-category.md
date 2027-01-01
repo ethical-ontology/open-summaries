@@ -13,7 +13,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Being by Proxy", "title-holding", "ontological substitution", "focality", "pros hen", "dependence", "grounding", "participation", "Reiner Schürmann", "hegemonic fantasm", "Broken Hegemonies", "the who", "modal category", "someone and something", "ownness", "non-vicariousness", "modal coincidence", "personal identity", "personhood", "Jemeinigkeit", "haecceity", "substitution trial", "non-scalar", "Gaetano Chiurazzi"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "The two doctrine pages of ethicalontology.org, checked against the texts"
 ---
 

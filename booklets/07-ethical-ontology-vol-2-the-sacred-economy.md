@@ -13,7 +13,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "The Sacred Economy", "preregistered philosophy", "historical trial", "archic office", "the seat", "who pays", "who answers", "sacred money", "temple", "religio", "Constantine", "progress", "Reiner Schürmann", "loss conditions"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Ethical Ontology, Volume II: The Sacred Economy. An open summary

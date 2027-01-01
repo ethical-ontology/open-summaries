@@ -16,7 +16,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "a-metaphysical ontology", "positive no-ground", "modal coincidence", "the who", "ownness", "non-vicariousness", "locus", "answerability", "the common", "being-with", "seat", "Being by Proxy", "three differences", "Gigantomachia", "phenomenology", "Heidegger", "Aristotle", "artificial intelligence", "Reading Between the Times"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # The work of Alessio Montaruli: overview and glossary
@@ -49,7 +48,7 @@ This booklet is released under the Creative Commons Attribution 4.0 Internationa
 | 6 | *Ethical Ontology, Volume I: The Modal Coincidence* | 2026 | 10.5281/zenodo.21721618 | The who as a category, tried region by region |
 | 7 | *Ethical Ontology, Volume II: The Sacred Economy* | 2026 | 10.5281/zenodo.21899230 | Method: a history conducted as a trial, asking whether anything in a sacred economy held the archic office |
 | 8 | *The Three Differences and the Sense of Being* (article) | 2026 | 10.5281/zenodo.21967023 | What / HOW, HOW / HOW, this own / another own; being as "the syncategorematic-deictic of times" |
-| 9 | *Ethical Ontology, Volume III: Gigantomachia* | 2027 | 10.5281/zenodo.24690588 | A possibility held open; a reading of the history of being; the seat |
+| 9 | *Ethical Ontology, Volume III: Gigantomachia* | 2027 | 10.5281/zenodo.24995222 | A possibility held open; a reading of the history of being; the seat |
 | 10 | Four articles on ownness (*The Individuating Factor*; *Across the Categorial Difference*; *Begleiten können*; *Ontological Pluralism Without Degrees of Being*) | 2026 | see booklet 10 | Ownness defended against Scotus and Heidegger, focality and univocity, Kant, and the ways-of-being debate |
 | 11 | Doctrine statements: *The Who as a Modal Category*; *Being by Proxy* | 2026 | 10.5281/zenodo.21727248; 10.5281/zenodo.21749202 | The two standing doctrines in compressed form |
 
@@ -126,7 +125,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Reading Between the Times", "vectorization is detemporalization", "structural veil", "intus legere", "locus-reinjection", "locus and position", "linguistic but worldless", "sprachlich aber weltlos", "genealogy-loss", "artificial fluency", "philosophy of AI", "phenomenology", "Heidegger", "Stiegler", "large language models"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Reading Between the Times: an open summary
@@ -329,7 +327,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Koinonia", "phenomenology of being-with", "Mitsein", "constitution without absolution", "carrier-not-author", "co-membership in answerable disclosedness", "the floor", "communio of Rede", "the fold", "withheld greeting", "Klaus Held", "Heidegger", "Rücksicht", "Nachsicht", "artificial fluency"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Koinonia: an open summary
@@ -527,7 +524,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "No Ground", "groundlessness", "phenomenology of being-with", "keeping", "answerability", "the floor", "the dead hand", "bequest of possibility", "forgiveness", "humiliation", "Reiner Schürmann", "broken hegemonies", "Gianni Vattimo", "Hannah Arendt", "Cyprus", "Larnaca", "Nicosia", "found variation", "eventfulness"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # No Ground: an open summary
@@ -714,7 +710,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "The Locus", "locus", "who answers", "answerability", "office and person", "address", "the alibi", "representation", "mandate", "joint action", "AI and answerability", "chatbots", "digital afterlife", "griefbots", "quotation", "phenomenology of being-with", "Cyprus", "Larnaca"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # The Locus: an open summary
@@ -900,7 +895,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Positive No-Ground", "positive no-ground", "answerability", "locus", "the common", "being-with", "singularisation", "Heidegger", "Levinas", "Leibniz", "Reiner Schürmann", "substitutive-attributive reduction", "delegation", "institutions", "the dead", "AI answerability", "insufficiency not impossibility", "ethical ontology"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing summary (merged 29 Nov 2026) and the author's 150-word abstract, checked against the full text"
 ---
 
@@ -1077,7 +1071,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "The Modal Coincidence", "who", "who-hood", "ownness", "modal coincidence", "ontological modality", "deictic determination", "substitution", "the who as a modal category", "modulation", "modalisation", "perimetralisation", "categorial violence", "worth is disclosed not derived", "finite-who postulate", "ognuno a modo suo", "Heidegger", "Duns Scotus", "Parfit", "Levinas", "philosophy of death", "animals", "dementia", "AI"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing chapter summary (29 Nov 2026), checked against the full text"
 ---
 
@@ -1283,7 +1276,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "The Sacred Economy", "preregistered philosophy", "historical trial", "archic office", "the seat", "who pays", "who answers", "sacred money", "temple", "religio", "Constantine", "progress", "Reiner Schürmann", "loss conditions"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Ethical Ontology, Volume II: The Sacred Economy. An open summary
@@ -1399,7 +1391,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "The Three Differences and the Sense of Being", "ontological difference", "categorial difference", "lateral difference", "who", "ownness", "non-vicariousness", "substitution", "modality", "Heidegger", "GA 24", "Basic Problems of Phenomenology", "Zeitlichkeit", "Temporalität", "deixis", "syncategorematic", "plural temporalisation", "Gaetano Chiurazzi"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing section summary and the author's abstract, checked against the article"
 ---
 
@@ -1538,7 +1529,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "ownness", "non-vicariousness", "who", "category", "differentia", "individuation", "haecceity", "Duns Scotus", "Jemeinigkeit", "Heidegger", "focality", "pros hen", "univocity", "Aristotle", "Deleuze", "Kant", "B131", "Ich denke", "transcendental apperception", "Reiner Schürmann", "title-holding", "grounding", "ontological pluralism", "ways of being", "degrees of being", "Jason Turner", "Kris McDaniel", "quantifier", "substitution trial", "modal coincidence", "a-metaphysical ontology"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "The articles as published on ethicalontology.org and the author's own abstracts, checked against the texts"
 ---
 
@@ -1714,7 +1704,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Being by Proxy", "title-holding", "ontological substitution", "focality", "pros hen", "dependence", "grounding", "participation", "Reiner Schürmann", "hegemonic fantasm", "Broken Hegemonies", "the who", "modal category", "someone and something", "ownness", "non-vicariousness", "modal coincidence", "personal identity", "personhood", "Jemeinigkeit", "haecceity", "substitution trial", "non-scalar", "Gaetano Chiurazzi"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "The two doctrine pages of ethicalontology.org, checked against the texts"
 ---
 

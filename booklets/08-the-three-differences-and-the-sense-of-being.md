@@ -13,7 +13,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "The Three Differences and the Sense of Being", "ontological difference", "categorial difference", "lateral difference", "who", "ownness", "non-vicariousness", "substitution", "modality", "Heidegger", "GA 24", "Basic Problems of Phenomenology", "Zeitlichkeit", "Temporalität", "deixis", "syncategorematic", "plural temporalisation", "Gaetano Chiurazzi"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing section summary and the author's abstract, checked against the article"
 ---
 

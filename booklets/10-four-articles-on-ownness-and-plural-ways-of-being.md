@@ -15,7 +15,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "ownness", "non-vicariousness", "who", "category", "differentia", "individuation", "haecceity", "Duns Scotus", "Jemeinigkeit", "Heidegger", "focality", "pros hen", "univocity", "Aristotle", "Deleuze", "Kant", "B131", "Ich denke", "transcendental apperception", "Reiner Schürmann", "title-holding", "grounding", "ontological pluralism", "ways of being", "degrees of being", "Jason Turner", "Kris McDaniel", "quantifier", "substitution trial", "modal coincidence", "a-metaphysical ontology"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "The articles as published on ethicalontology.org and the author's own abstracts, checked against the texts"
 ---
 

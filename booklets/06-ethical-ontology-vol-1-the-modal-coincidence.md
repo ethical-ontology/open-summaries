@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "The Modal Coincidence", "who", "who-hood", "ownness", "modal coincidence", "ontological modality", "deictic determination", "substitution", "the who as a modal category", "modulation", "modalisation", "perimetralisation", "categorial violence", "worth is disclosed not derived", "finite-who postulate", "ognuno a modo suo", "Heidegger", "Duns Scotus", "Parfit", "Levinas", "philosophy of death", "animals", "dementia", "AI"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing chapter summary (29 Nov 2026), checked against the full text"
 ---
 

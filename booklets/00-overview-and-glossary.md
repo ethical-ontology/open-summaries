@@ -10,7 +10,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Ethical Ontology", "a-metaphysical ontology", "positive no-ground", "modal coincidence", "the who", "ownness", "non-vicariousness", "locus", "answerability", "the common", "being-with", "seat", "Being by Proxy", "three differences", "Gigantomachia", "phenomenology", "Heidegger", "Aristotle", "artificial intelligence", "Reading Between the Times"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # The work of Alessio Montaruli: overview and glossary
@@ -43,7 +42,7 @@ This booklet is released under the Creative Commons Attribution 4.0 Internationa
 | 6 | *Ethical Ontology, Volume I: The Modal Coincidence* | 2026 | 10.5281/zenodo.21721618 | The who as a category, tried region by region |
 | 7 | *Ethical Ontology, Volume II: The Sacred Economy* | 2026 | 10.5281/zenodo.21899230 | Method: a history conducted as a trial, asking whether anything in a sacred economy held the archic office |
 | 8 | *The Three Differences and the Sense of Being* (article) | 2026 | 10.5281/zenodo.21967023 | What / HOW, HOW / HOW, this own / another own; being as "the syncategorematic-deictic of times" |
-| 9 | *Ethical Ontology, Volume III: Gigantomachia* | 2027 | 10.5281/zenodo.24690588 | A possibility held open; a reading of the history of being; the seat |
+| 9 | *Ethical Ontology, Volume III: Gigantomachia* | 2027 | 10.5281/zenodo.24995222 | A possibility held open; a reading of the history of being; the seat |
 | 10 | Four articles on ownness (*The Individuating Factor*; *Across the Categorial Difference*; *Begleiten können*; *Ontological Pluralism Without Degrees of Being*) | 2026 | see booklet 10 | Ownness defended against Scotus and Heidegger, focality and univocity, Kant, and the ways-of-being debate |
 | 11 | Doctrine statements: *The Who as a Modal Category*; *Being by Proxy* | 2026 | 10.5281/zenodo.21727248; 10.5281/zenodo.21749202 | The two standing doctrines in compressed form |
 

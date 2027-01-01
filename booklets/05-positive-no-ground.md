@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Positive No-Ground", "positive no-ground", "answerability", "locus", "the common", "being-with", "singularisation", "Heidegger", "Levinas", "Leibniz", "Reiner Schürmann", "substitutive-attributive reduction", "delegation", "institutions", "the dead", "AI answerability", "insufficiency not impossibility", "ethical ontology"]
-status: "DRAFT for the author's review. Not yet published."
 based_on: "Existing summary (merged 29 Nov 2026) and the author's 150-word abstract, checked against the full text"
 ---
 

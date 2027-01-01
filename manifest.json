@@ -16,7 +16,7 @@
       "title": "The work of Alessio Montaruli: overview and glossary",
       "source_dois": [],
       "doi": "10.5281/zenodo.24951565",
-      "sha256": "18cefad66ec829d7cb762cca1d87b614abd21875e22babbb6a075efd0c2b0d98",
+      "sha256": "7a567d62ab0623da5c192fc18b93f861c68b2aaa21ed3ab0191089f52b79e788",
       "release": "v1.0"
     },
     {
@@ -25,7 +25,7 @@
       "title": "Reading Between the Times: an open summary",
       "source_dois": [],
       "doi": "10.5281/zenodo.24951567",
-      "sha256": "53b390d49bafc09a91ca872f08ef98f9c2a74bac77b311651c52c1bac844a41d",
+      "sha256": "8e25642ff8921466ab845c06d9319ccab4984e2f488af8ae4b939073ef5861bb",
       "release": "v1.0"
     },
     {
@@ -36,7 +36,7 @@
         "10.5281/zenodo.21626867"
       ],
       "doi": "10.5281/zenodo.24951571",
-      "sha256": "dbc894a15b520b80044f2a3584754d2e7b3c74b1ee6c94311d204dab48dfc33b",
+      "sha256": "790b645a990b1f93217949dcf4eab8ca7377dbb7580395131b3623b8cea0dc5f",
       "release": "v1.0"
     },
     {
@@ -47,7 +47,7 @@
         "10.5281/zenodo.21627256"
       ],
       "doi": "10.5281/zenodo.24951573",
-      "sha256": "f516f7122d846268eb1c41952b722e3ac4a8ba3943f38f544130f8f69dec6351",
+      "sha256": "58e7cb9b2a4135ee174bd187e918191ec0a787680f95ddcf0b702ec393161613",
       "release": "v1.0"
     },
     {
@@ -58,7 +58,7 @@
         "10.5281/zenodo.21628282"
       ],
       "doi": "10.5281/zenodo.24951575",
-      "sha256": "e936d70862a6f23f57fc4d81bb87f22be10e4d6b4bb5d6ed282e939f9f588168",
+      "sha256": "0da0bb8353eb7b6c69bf48de064097e416441d011463c84a95f684f78f03996d",
       "release": "v1.0"
     },
     {
@@ -69,7 +69,7 @@
         "10.5281/zenodo.21628404"
       ],
       "doi": "10.5281/zenodo.24951577",
-      "sha256": "e590a2d5acc0959f057d5d665067282bd4a029b419108f22fe29af44994bbadb",
+      "sha256": "fd6300b584ce416a2603062904c41d0e413fa9b7d97952dc4dff952c83064539",
       "release": "v1.0"
     },
     {
@@ -80,7 +80,7 @@
         "10.5281/zenodo.21721618"
       ],
       "doi": "10.5281/zenodo.24951579",
-      "sha256": "bd779149b1979bed1aff51405c1ed199bd0a2afc1e495d6ec1f6405d4c9e3d1a",
+      "sha256": "fadeb4b13cecd4c48bad5ba1b5eca56c0d65b8f55cd3dd484ab301ac92fc5d5f",
       "release": "v1.0"
     },
     {
@@ -92,7 +92,7 @@
         "10.5281/zenodo.21877854"
       ],
       "doi": "10.5281/zenodo.24951581",
-      "sha256": "8f31ab821e0f616a82903a574c6846e8ea01d46411c9ca408fbabbbb7237d6de",
+      "sha256": "6cc63759567909e34961f491bce904afaf657ea2ec6307d4413429670a2069dd",
       "release": "v1.0"
     },
     {
@@ -104,7 +104,7 @@
         "10.5281/zenodo.21967186"
       ],
       "doi": "10.5281/zenodo.24951583",
-      "sha256": "0c73b056e6b4ef069da9f3edc83a0e980ec1a53dd8722c7ea6620c8b7971a125",
+      "sha256": "4fa160f4177a72b7367b4e517f8da9fc01bbfac34a85e68b475c9d60f8a0ee48",
       "release": "v1.0"
     },
     {
@@ -112,7 +112,7 @@
       "file": "held-until-2027-01-01/09-ethical-ontology-vol-3-gigantomachia.md",
       "title": "Ethical Ontology, Volume III: Gigantomachia: an open summary",
       "source_dois": [
-        "10.5281/zenodo.24690588",
+        "10.5281/zenodo.24995222",
         "10.5281/zenodo.24690590"
       ],
       "doi": "TO_BE_ASSIGNED",
@@ -130,7 +130,7 @@
         "10.5281/zenodo.21779099"
       ],
       "doi": "10.5281/zenodo.24951587",
-      "sha256": "7f82eafea4df244ef76ed7cf4899c7d5a2da41897c24286b0112b30771fb0ba3",
+      "sha256": "c89f7b5f1927d7d9f5321b2d190450ce88e9c69581b598e38037fd408397afbc",
       "release": "v1.0"
     },
     {
@@ -143,7 +143,7 @@
         "10.5281/zenodo.21727248"
       ],
       "doi": "10.5281/zenodo.24951589",
-      "sha256": "3ff833b255c62061d358c39c1795cf2e422d6e2db8c50b595c80d3cac5246865",
+      "sha256": "0ebe96ad01c13fefa30817b624dd6c487d1989401656a4c598f45d6da7909ca5",
       "release": "v1.0"
     }
   ]

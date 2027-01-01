@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "No Ground", "groundlessness", "phenomenology of being-with", "keeping", "answerability", "the floor", "the dead hand", "bequest of possibility", "forgiveness", "humiliation", "Reiner Schürmann", "broken hegemonies", "Gianni Vattimo", "Hannah Arendt", "Cyprus", "Larnaca", "Nicosia", "found variation", "eventfulness"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # No Ground: an open summary

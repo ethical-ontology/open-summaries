@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "The Locus", "locus", "who answers", "answerability", "office and person", "address", "the alibi", "representation", "mandate", "joint action", "AI and answerability", "chatbots", "digital afterlife", "griefbots", "quotation", "phenomenology of being-with", "Cyprus", "Larnaca"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # The Locus: an open summary

@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Koinonia", "phenomenology of being-with", "Mitsein", "constitution without absolution", "carrier-not-author", "co-membership in answerable disclosedness", "the floor", "communio of Rede", "the fold", "withheld greeting", "Klaus Held", "Heidegger", "Rücksicht", "Nachsicht", "artificial fluency"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Koinonia: an open summary

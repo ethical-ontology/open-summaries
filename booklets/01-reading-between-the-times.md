@@ -12,7 +12,6 @@ licence: "CC BY 4.0 (this summary)"
 date: "2026-12"
 language: "en"
 keywords: ["Alessio Montaruli", "Reading Between the Times", "vectorization is detemporalization", "structural veil", "intus legere", "locus-reinjection", "locus and position", "linguistic but worldless", "sprachlich aber weltlos", "genealogy-loss", "artificial fluency", "philosophy of AI", "phenomenology", "Heidegger", "Stiegler", "large language models"]
-status: "DRAFT for the author's review. Not yet published."
 ---
 
 # Reading Between the Times: an open summary
