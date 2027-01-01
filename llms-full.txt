@@ -52,7 +52,7 @@ This booklet is released under the Creative Commons Attribution 4.0 Internationa
 | 10 | Four articles on ownness (*The Individuating Factor*; *Across the Categorial Difference*; *Begleiten können*; *Ontological Pluralism Without Degrees of Being*) | 2026 | see booklet 10 | Ownness defended against Scotus and Heidegger, focality and univocity, Kant, and the ways-of-being debate |
 | 11 | Doctrine statements: *The Who as a Modal Category*; *Being by Proxy* | 2026 | 10.5281/zenodo.21727248; 10.5281/zenodo.21749202 | The two standing doctrines in compressed form |
 
-*Note on companion formal studies and DOIs.* Zenodo identifiers in this table are concept DOIs resolving to the latest version (where Zenodo separates concept and version DOIs). A companion formal study, *The Calculus of Modal Coincidence* (2026; DOI 10.5281/zenodo.21497199), gives the formal grammar of Volume I and is cited across Booklets 6, 9, 10 and 11; it has no separate booklet of its own.
+*Note on companion formal studies and DOIs.* Zenodo identifiers in this table are concept DOIs resolving to the latest version (where Zenodo separates concept and version DOIs). Two are version DOIs instead: that of Volume II (10.5281/zenodo.21899230) and that of Volume III (10.5281/zenodo.24995222, Version 2.0). A companion formal study, *The Calculus of Modal Coincidence* (2026; DOI 10.5281/zenodo.21497199), gives the formal grammar of Volume I and is cited across Booklets 6, 9, 10 and 11; it has no separate booklet of its own.
 
 ## How the parts fit
 
@@ -108,7 +108,7 @@ The series names its debts in each work. Among them: Gaetano Chiurazzi (modality
 
 ## Citation
 
-Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951565
+Alessio Montaruli, *The work of Alessio Montaruli: overview and glossary* (Ethical Ontology: Open Summaries, booklet 0), 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.24951564
 
 
 ---
