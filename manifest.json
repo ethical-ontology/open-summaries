@@ -1,6 +1,6 @@
 {
   "series": "Ethical Ontology: Open Summaries",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Alessio Montaruli",
     "orcid": "0009-0008-5435-3692"
@@ -109,14 +109,14 @@
     },
     {
       "booklet": 9,
-      "file": "held-until-2027-01-01/09-ethical-ontology-vol-3-gigantomachia.md",
+      "file": "booklets/09-ethical-ontology-vol-3-gigantomachia.md",
       "title": "Ethical Ontology, Volume III: Gigantomachia: an open summary",
       "source_dois": [
         "10.5281/zenodo.24995222",
         "10.5281/zenodo.24690590"
       ],
-      "doi": "TO_BE_ASSIGNED",
-      "sha256": "e75c62234e5d1956ee937bf2e566e16899e43ad1892fad03406defd6b177e37c",
+      "doi": null,
+      "sha256": "596a970bbe8fb882324ecd823be8ce20079892861131f5d8a1521c4f056c6c75",
       "release": "2027-01-01"
     },
     {

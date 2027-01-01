@@ -29,7 +29,7 @@ The original books and articles are not in this repository and keep their own li
 | 6 | [Ethical Ontology, Volume I](booklets/06-ethical-ontology-vol-1-the-modal-coincidence.md) | *The Modal Coincidence* (2026) |
 | 7 | [Ethical Ontology, Volume II](booklets/07-ethical-ontology-vol-2-the-sacred-economy.md) | *The Sacred Economy* (2026) |
 | 8 | [The Three Differences and the Sense of Being](booklets/08-the-three-differences-and-the-sense-of-being.md) | Article (2026) |
-| 9 | Ethical Ontology, Volume III: *Gigantomachia* | Published here on 1 January 2027 |
+| 9 | [Ethical Ontology, Volume III](booklets/09-ethical-ontology-vol-3-gigantomachia.md) | *Gigantomachia* (2027) |
 | 10 | [Four articles on ownness](booklets/10-four-articles-on-ownness-and-plural-ways-of-being.md) | *The Individuating Factor*; *Across the Categorial Difference*; *Begleiten können*; *Ontological Pluralism Without Degrees of Being* |
 | 11 | [Two doctrines](booklets/11-doctrine-being-by-proxy-and-the-who-as-a-modal-category.md) | *The Who as a Modal Category*; *Being by Proxy* |
 

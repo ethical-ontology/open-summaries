@@ -14,6 +14,7 @@ Key formulas: "The manner is ownerless; the obtaining is own." "To explain a thi
 - [Ethical Ontology, Volume I: The Modal Coincidence](booklets/06-ethical-ontology-vol-1-the-modal-coincidence.md): the who as a category
 - [Ethical Ontology, Volume II: The Sacred Economy](booklets/07-ethical-ontology-vol-2-the-sacred-economy.md): history conducted as a trial; the seat
 - [The Three Differences and the Sense of Being](booklets/08-the-three-differences-and-the-sense-of-being.md): what/HOW, HOW/HOW, this own/another own
+- [Ethical Ontology, Volume III: Gigantomachia](booklets/09-ethical-ontology-vol-3-gigantomachia.md): the battle over being; a possibility held open; the seat
 - [Four articles on ownness and plural ways of being](booklets/10-four-articles-on-ownness-and-plural-ways-of-being.md): individuation, focality, Kant, ontological pluralism
 - [Two doctrines: Being by Proxy and The Who as a Modal Category](booklets/11-doctrine-being-by-proxy-and-the-who-as-a-modal-category.md): The Who as a Modal Category; Being by Proxy
 
